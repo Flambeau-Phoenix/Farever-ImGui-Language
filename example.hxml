@@ -1,0 +1,8 @@
+-cp src
+-cp example
+-lib hlx-runtime
+-resource example/locales.json@demo-locales
+-D hl-ver=1.17.0
+-dce full
+-main ModEntry
+-hl langdemo.hl

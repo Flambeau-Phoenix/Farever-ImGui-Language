@@ -1,0 +1,83 @@
+{
+  "es": {
+    "Language": "Idioma",
+    "Automatic": "Automático",
+    "Language demo": "Prueba de idioma",
+    "Welcome!": "¡Bienvenido!",
+    "Add one": "Sumar uno",
+    "Reset": "Restablecer",
+    "Count": "Total"
+  },
+  "fr": {
+    "Language": "Langue",
+    "Automatic": "Automatique",
+    "Language demo": "Démo de langue",
+    "Welcome!": "Bienvenue !",
+    "Add one": "Ajouter un",
+    "Reset": "Réinitialiser",
+    "Count": "Total"
+  },
+  "de": {
+    "Language": "Sprache",
+    "Automatic": "Automatisch",
+    "Language demo": "Sprachdemo",
+    "Welcome!": "Willkommen!",
+    "Add one": "Eins hinzufügen",
+    "Reset": "Zurücksetzen",
+    "Count": "Anzahl"
+  },
+  "ja": {
+    "Language": "言語",
+    "Automatic": "自動",
+    "Language demo": "言語デモ",
+    "Welcome!": "ようこそ！",
+    "Add one": "1 増やす",
+    "Reset": "リセット",
+    "Count": "合計"
+  },
+  "ko": {
+    "Language": "언어",
+    "Automatic": "자동",
+    "Language demo": "언어 데모",
+    "Welcome!": "환영합니다!",
+    "Add one": "1 더하기",
+    "Reset": "초기화",
+    "Count": "합계"
+  },
+  "pl": {
+    "Language": "Język",
+    "Automatic": "Automatyczny",
+    "Language demo": "Demo językowe",
+    "Welcome!": "Witaj!",
+    "Add one": "Dodaj jeden",
+    "Reset": "Wyzeruj",
+    "Count": "Licznik"
+  },
+  "pt-br": {
+    "Language": "Idioma",
+    "Automatic": "Automático",
+    "Language demo": "Demonstração de idioma",
+    "Welcome!": "Boas-vindas!",
+    "Add one": "Somar um",
+    "Reset": "Redefinir",
+    "Count": "Total"
+  },
+  "ru": {
+    "Language": "Язык",
+    "Automatic": "Автоматически",
+    "Language demo": "Выбор языка",
+    "Welcome!": "Добро пожаловать!",
+    "Add one": "Добавить один",
+    "Reset": "Сбросить",
+    "Count": "Счётчик"
+  },
+  "zh": {
+    "Language": "语言",
+    "Automatic": "自动",
+    "Language demo": "语言演示",
+    "Welcome!": "欢迎！",
+    "Add one": "加一",
+    "Reset": "重置",
+    "Count": "计数"
+  }
+}
